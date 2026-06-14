@@ -1,0 +1,14 @@
+.SearchBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.InputField {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
